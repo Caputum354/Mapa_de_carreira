@@ -1,0 +1,151 @@
+{
+  "seo": {
+    "title": "Ítalo Moreno | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Ítalo Moreno, com objetivo profissional, trilha de desenvolvimento, habilidades técnicas, idiomas e contatos.",
+    "author": "Ítalo Moreno",
+    "canonicalUrl": "https://www.linkedin.com/in/italo-moreno/"
+  },
+  "profile": {
+    "name": "Ítalo Moreno",
+    "headline": "Desenvolvedor Full Stack Python | Analista de Sistemas | Segurança Cibernética",
+    "photo": "assets/images/profile-italo.png",
+    "photoAlt": "Avatar profissional com as iniciais de Ítalo Moreno",
+    "summary": "Sou formado Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento Full Stack Python, análise de sistemas e segurança cibernética. Tenho conhecimentos em HTML, CSS, JavaScript, React.js, Node.js, Python, MySQL, AWS, Power BI e ferramentas de UI/UX como Canva e Figma. Busco evoluir em projetos que unam tecnologia, acessibilidade, organização e impacto real para pessoas e empresas.",
+    "cvUrl": "assets/docs/Curriculo-Italo-Moreno.pdf"
+  },
+  "contacts": [
+    {
+      "label": "github.com/Caputum354",
+      "url": "https://github.com/Caputum354"
+    },
+    {
+      "label": "linkedin.com/in/italo-moreno",
+      "url": "https://www.linkedin.com/in/italo-moreno/"
+    }  
+  ],
+  "careerSteps": [
+    {
+      "title": "1. Base profissional em Desenvolvimento Full Stack",
+      "description": "Fortalecer os fundamentos de programação, lógica, frontend, backend e banco de dados para atuar como desenvolvedor Full Stack Python em projetos reais.",
+      "softSkills": [
+        "Organização para conciliar faculdade, cursos e prática constante.",
+        "Comunicação clara para trabalhar em equipe e entender necessidades do usuário.",
+        "Proatividade para resolver problemas e buscar melhoria contínua."
+      ],
+      "roadmap": [
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "MySQL",
+        "Git e GitHub"
+      ]
+    },
+    {
+      "title": "2. Evolução para Analista de Sistemas",
+      "description": "Aprofundar a visão de requisitos, arquitetura, documentação e integração entre sistemas, conectando tecnologia às necessidades de negócio.",
+      "softSkills": [
+        "Pensamento analítico para transformar problemas em soluções digitais.",
+        "Responsabilidade com prazos, testes e qualidade das entregas.",
+        "Capacidade de documentar processos e explicar soluções técnicas."
+      ],
+      "roadmap": [
+        "Análise de requisitos",
+        "APIs",
+        "Modelagem de dados",
+        "Power BI",
+        "AWS",
+        "Documentação técnica"
+      ]
+    },
+    {
+      "title": "3. Especialização em Segurança Cibernética",
+      "description": "Construir uma carreira com foco em sistemas seguros, proteção de dados, boas práticas de desenvolvimento e prevenção de riscos digitais.",
+      "softSkills": [
+        "Atenção aos detalhes para identificar vulnerabilidades e falhas.",
+        "Ética e responsabilidade ao lidar com dados e ambientes digitais.",
+        "Aprendizado contínuo para acompanhar novas ameaças e tecnologias."
+      ],
+      "roadmap": [
+        "Fundamentos de redes",
+        "Segurança web",
+        "Boas práticas OWASP",
+        "Cloud Security",
+        "Monitoramento",
+        "Análise de riscos"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Desenvolvimento Web",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 82
+        },
+        {
+          "name": "React.js",
+          "level": 72
+        },
+        {
+          "name": "Node.js",
+          "level": 68
+        }
+      ]
+    },
+    {
+      "title": "Back-end, dados e cloud",
+      "skills": [
+        {
+          "name": "Python",
+          "level": 78
+        },
+        {
+          "name": "MySQL",
+          "level": 70
+        },
+        {
+          "name": "AWS",
+          "level": 58
+        },
+        {
+          "name": "Power BI",
+          "level": 65
+        }
+      ]
+    },
+    {
+      "title": "Design e produtividade",
+      "skills": [
+        {
+          "name": "Figma e Canva",
+          "level": 70
+        },
+        {
+          "name": "Excel, PowerPoint e Word",
+          "level": 78
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Atendimento ao cliente",
+    "Gestão de caixa",
+    "Controle de estoque",
+    "Criação de planilhas",
+    "UI/UX",
+    "Acessibilidade",
+    "Trabalho em equipe"
+  ],
+  "languages": [
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Inglês"
+    }
+  ]
+}
